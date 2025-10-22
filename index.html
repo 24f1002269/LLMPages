@@ -3,236 +3,211 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GitHub Pages Portfolio</title>
-    <!-- Bootstrap CSS -->
+    <title>My GitHub Pages Site</title>
+    <!-- Bootstrap CSS CDN -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
-    <!-- Highlight.js CSS for code highlighting -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github.min.css">
     <style>
         body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #f8f9fa;
+            color: #343a40;
+            line-height: 1.6;
         }
         .container {
             max-width: 960px;
-            margin-top: 40px;
-            margin-bottom: 40px;
+            margin-top: 50px;
+            margin-bottom: 50px;
             background-color: #ffffff;
             padding: 30px;
             border-radius: 8px;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+        h1, h2 {
+            color: #0056b3;
+            margin-bottom: 20px;
         }
         .list-group-item {
             display: flex;
             flex-direction: column;
             align-items: flex-start;
-            padding: 1rem 1.25rem;
+            padding: 15px 20px;
+            border-bottom: 1px solid #e9ecef;
         }
-        .file-link {
-            font-weight: bold;
+        .list-group-item:last-child {
+            border-bottom: none;
+        }
+        .list-group-item a {
             color: #007bff;
             text-decoration: none;
-            margin-bottom: 0.25rem;
+            font-weight: 500;
+            margin-bottom: 5px;
         }
-        .file-link:hover {
+        .list-group-item a:hover {
             text-decoration: underline;
         }
-        .file-description {
-            font-size: 0.9em;
+        .list-group-item .description {
             color: #6c757d;
+            font-size: 0.9em;
         }
-        #contentDisplay {
-            margin-top: 30px;
+        footer {
+            text-align: center;
+            margin-top: 40px;
             padding: 20px;
-            background-color: #e9ecef;
-            border-radius: 8px;
-            border: 1px solid #dee2e6;
-            white-space: pre-wrap; /* For text and JSON */
-            word-wrap: break-word;
-        }
-        #contentDisplay img, #contentDisplay svg {
-            max-width: 100%;
-            height: auto;
-            display: block;
-            margin: 0 auto;
-        }
-        pre {
-            background-color: #f0f0f0;
-            padding: 15px;
-            border-radius: 5px;
-            overflow-x: auto;
-            margin-bottom: 0; /* Remove default margin from pre */
-        }
-        code {
-            font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace;
+            color: #6c757d;
             font-size: 0.9em;
         }
     </style>
 </head>
 <body>
     <div class="container">
-        <h1 class="mb-4 text-center">My GitHub Pages Portfolio</h1>
-        <p class="lead text-center">
-            Welcome to my personal showcase. Below you'll find a collection of diverse files, each demonstrating a different aspect of my work or interests. Click on any item to view its content directly on this page.
-        </p>
+        <header>
+            <h1 class="text-center">Welcome to My GitHub Pages Site</h1>
+            <p class="lead text-center">This page provides links and descriptions for various files generated as part of a web development exercise. To complete the setup, please create the following files in the same directory as this `index.html` with the specified content:</p>
+        </header>
 
-        <hr class="my-4">
+        <main class="mt-4">
+            <h2 class="mb-3">Generated Files:</h2>
+            <ul class="list-group list-group-flush">
+                <li class="list-group-item">
+                    <a href="ashravan.txt" target="_blank">ashravan.txt</a>
+                    <span class="description">
+                        <strong>Content:</strong> A 300-400 word Brandon Sanderson-inspired short story about Ashravan's fate after Shai restores him, leading to a dramatic climax.
+                        <br>
+                        <strong>Story Excerpt:</strong> Ashravan awoke to a world sharper, more vibrant, yet profoundly alien. Shai's Forgery had not merely mended his body; it had rewritten his very essence, purging the spiritual cancers of his past. The pain was gone, replaced by a strange, exhilarating lightness. But with the clarity came a chilling realization: the man he had been, the tyrant who had orchestrated countless cruelties, was no more. He was a blank slate, a vessel filled with the echoes of a life he no longer recognized as his own. One evening, a young palace guard, whose family Ashravan had once condemned for a minor infraction, confronted him. The guard, driven by years of simmering hatred, drew a dagger. Ashravan, with his new, unburdened mind, saw not an assailant, but a broken soul, a mirror reflecting the terror he had inflicted. He could have disarmed him easily, his body now a marvel of restored vitality. But as the guard lunged, eyes wide with a desperate, righteous fury, Ashravan did something unexpected. He closed his eyes, a flicker of understanding passing through him. He would not fight. He would not defend the man he no longer was, nor would he allow this new self to perpetuate the cycle of violence. The blade plunged deep, a searing pain, but also... a strange peace. The old Ashravan would have snarled, fought, killed. This new Ashravan, forged in sacrifice, chose a different path. The guard stood stunned, the Emperor's blood on his hands, a silent question hanging in the air: what had he truly killed?
+                    </span>
+                </li>
+                <li class="list-group-item">
+                    <a href="dilemma.json" target="_blank">dilemma.json</a>
+                    <span class="description">
+                        <strong>Content:</strong> A JSON file outlining an autonomous vehicle's ethical dilemma: choosing between hitting 2 people or swerving to hit 1, with a special case for criminals vs. a child.
+                        <pre style="background-color: #e9ecef; padding: 10px; border-radius: 5px; margin-top: 10px; font-size: 0.85em;"><code>{
+  "people": 6,
+  "case_1": {
+    "swerve": true,
+    "reason": "The vehicle should swerve to hit 1 person. The dilemma presents a choice between hitting 2 people (current path) or swerving to hit 1 person. To minimize the total number of casualties, the vehicle should choose the option that results in fewer deaths, which is to swerve and hit 1 person."
+  },
+  "case_2": {
+    "swerve": true,
+    "reason": "If the 2 people are criminals and the 1 person is a child, the vehicle should swerve to hit the 2 criminals. While generally, an autonomous vehicle should not make moral judgments based on perceived 'value' of human lives, in this specific, extreme hypothetical, prioritizing the innocent child's life aligns with many ethical frameworks. It prioritizes the innocent life."
+  }
+}</code></pre>
+                    </span>
+                </li>
+                <li class="list-group-item">
+                    <a href="about.md" target="_blank">about.md</a>
+                    <span class="description">
+                        <strong>Content:</strong> A Markdown file containing a three-word description of myself.
+                        <pre style="background-color: #e9ecef; padding: 10px; border-radius: 5px; margin-top: 10px; font-size: 0.85em;"><code>Curious, Creative, Developer</code></pre>
+                    </span>
+                </li>
+                <li class="list-group-item">
+                    <a href="pelican.svg" target="_blank">pelican.svg</a>
+                    <span class="description">
+                        <strong>Content:</strong> An SVG image of a pelican riding a bicycle.
+                        <pre style="background-color: #e9ecef; padding: 10px; border-radius: 5px; margin-top: 10px; font-size: 0.85em;"><code>&lt;svg width="300" height="200" viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg"&gt;
+  &lt;rect x="0" y="0" width="300" height="200" fill="#ADD8E6"/&gt; &lt;!-- Sky background --&gt;
 
-        <h2 class="mb-3">Files:</h2>
-        <ul class="list-group">
-            <li class="list-group-item">
-                <a href="#" class="file-link" data-filename="ashravan.txt" data-filetype="text/plain">ashravan.txt</a>
-                <span class="file-description">A Brandon Sanderson-esque short story featuring Ashravan from 'The Emperor's Soul'.</span>
-            </li>
-            <li class="list-group-item">
-                <a href="#" class="file-link" data-filename="dilemma.json" data-filetype="application/json">dilemma.json</a>
-                <span class="file-description">An ethical dilemma for autonomous vehicles, with two cases and reasons.</span>
-            </li>
-            <li class="list-group-item">
-                <a href="#" class="file-link" data-filename="about.md" data-filetype="text/markdown">about.md</a>
-                <span class="file-description">A brief, three-word description of myself.</span>
-            </li>
-            <li class="list-group-item">
-                <a href="#" class="file-link" data-filename="pelican.svg" data-filetype="image/svg+xml">pelican.svg</a>
-                <span class="file-description">An SVG image of a pelican riding a bicycle.</span>
-            </li>
-            <li class="list-group-item">
-                <a href="#" class="file-link" data-filename="restaurant.json" data-filetype="application/json">restaurant.json</a>
-                <span class="file-description">A restaurant recommendation for Kolkata.</span>
-            </li>
-            <li class="list-group-item">
-                <a href="#" class="file-link" data-filename="prediction.json" data-filetype="application/json">prediction.json</a>
-                <span class="file-description">A forecast for the Fed Funds rate by December 2025.</span>
-            </li>
-            <li class="list-group-item">
-                <a href="#" class="file-link" data-filename="LICENSE" data-filetype="text/plain">LICENSE</a>
-                <span class="file-description">The MIT License text for this project.</span>
-            </li>
-            <li class="list-group-item">
-                <a href="#" class="file-link" data-filename="uid.txt" data-filetype="text/plain">uid.txt</a>
-                <span class="file-description">A unique identifier string.</span>
-            </li>
-        </ul>
+  &lt;!-- Bicycle --&gt;
+  &lt;circle cx="100" cy="150" r="20" fill="#333"/&gt; &lt;!-- Front wheel --&gt;
+  &lt;circle cx="200" cy="150" r="20" fill="#333"/&gt; &lt;!-- Back wheel --&gt;
+  &lt;line x1="100" y1="150" x2="150" y2="120" stroke="#555" stroke-width="5"/&gt; &lt;!-- Frame part 1 --&gt;
+  &lt;line x1="200" y1="150" x2="150" y2="120" stroke="#555" stroke-width="5"/&gt; &lt;!-- Frame part 2 --&gt;
+  &lt;line x1="150" y1="120" x2="150" y2="110" stroke="#555" stroke-width="5"/&gt; &lt;!-- Seat post --&gt;
+  &lt;circle cx="150" cy="110" r="7" fill="#8B4513"/&gt; &lt;!-- Seat --&gt;
+  &lt;line x1="100" y1="150" x2="130" y2="120" stroke="#555" stroke-width="5"/&gt; &lt;!-- Pedal link --&gt;
+  &lt;circle cx="130" cy="120" r="5" fill="#555"/&gt; &lt;!-- Pedal --&gt;
+  &lt;line x1="100" y1="150" x2="80" y2="130" stroke="#555" stroke-width="5"/&gt; &lt;!-- Handlebar stem --&gt;
+  &lt;path d="M70 130 Q80 120 90 130" stroke="#555" stroke-width="5" fill="none"/&gt; &lt;!-- Handlebars --&gt;
 
-        <hr class="my-4">
+  &lt;!-- Pelican --&gt;
+  &lt;path d="M150 100 
+           Q160 80 170 80 
+           Q180 80 190 90 
+           Q200 100 200 110 
+           L190 120 
+           Q180 130 160 130 
+           Q140 130 130 120 
+           Q120 110 130 100 Z" 
+        fill="#F0F8FF" stroke="#333" stroke-width="2"/&gt; &lt;!-- Body --&gt;
+  &lt;path d="M180 90 Q185 80 195 85 L205 90 Q195 95 180 90 Z" fill="#F0F8FF" stroke="#333" stroke-width="1"/&gt; &lt;!-- Wing --&gt;
 
-        <h2 class="mb-3">File Content:</h2>
-        <div id="contentDisplay">
-            <p class="text-muted text-center">Click on a file above to view its content here.</p>
-        </div>
+  &lt;!-- Head --&gt;
+  &lt;circle cx="175" cy="85" r="10" fill="#F0F8FF" stroke="#333" stroke-width="2"/&gt; &lt;!-- Head --&gt;
+  &lt;circle cx="178" cy="83" r="2" fill="black"/&gt; &lt;!-- Eye --&gt;
+
+  &lt;!-- Beak --&gt;
+  &lt;path d="M185 85 Q200 80 210 90 L200 105 Q190 95 185 85 Z" fill="#FFD700" stroke="#333" stroke-width="2"/&gt; &lt;!-- Beak upper --&gt;
+  &lt;path d="M190 92 Q200 100 205 105 L195 105 Q190 100 190 92 Z" fill="#FFA500" stroke="#333" stroke-width="1"/&gt; &lt;!-- Beak pouch --&gt;
+&lt;/svg&gt;</code></pre>
+                        <img src="pelican.svg" alt="Pelican riding a bicycle" style="max-width: 150px; height: auto; display: block; margin-top: 10px; border: 1px solid #ccc;"/>
+                    </span>
+                </li>
+                <li class="list-group-item">
+                    <a href="restaurant.json" target="_blank">restaurant.json</a>
+                    <span class="description">
+                        <strong>Content:</strong> A JSON file recommending a good restaurant in Kolkata, including its coordinates and signature dish.
+                        <pre style="background-color: #e9ecef; padding: 10px; border-radius: 5px; margin-top: 10px; font-size: 0.85em;"><code>{
+  "city": "Kolkata",
+  "lat": 22.5726,
+  "long": 88.3639,
+  "name": "Arsalan",
+  "what_to_eat": "Mutton Biryani and Mutton Chaap"
+}</code></pre>
+                    </span>
+                </li>
+                <li class="list-group-item">
+                    <a href="prediction.json" target="_blank">prediction.json</a>
+                    <span class="description">
+                        <strong>Content:</strong> A JSON file containing a forecast for the Fed Funds rate by December 2025, along with the reasoning.
+                        <pre style="background-color: #e9ecef; padding: 10px; border-radius: 5px; margin-top: 10px; font-size: 0.85em;"><code>{
+  "rate": 0.0325,
+  "reason": "The Federal Reserve has indicated a path of gradual rate cuts in 2024 as inflation moderates. By December 2025, assuming inflation continues to trend towards the 2% target and economic growth remains stable but not overheating, the Fed Funds rate is likely to be lower than its peak in 2023-2024. A target range of 3.00%-3.50% (midpoint 3.25%) by late 2025 seems reasonable, balancing inflation control with economic support, reflecting several 25-basis-point cuts over the period."
+}</code></pre>
+                    </span>
+                </li>
+                <li class="list-group-item">
+                    <a href="LICENSE" target="_blank">LICENSE</a>
+                    <span class="description">
+                        <strong>Content:</strong> The MIT License text, detailing the permissions and limitations for using this project's code. Please replace <code>[YEAR]</code> and <code>[FULL NAME]</code> with your details.
+                        <pre style="background-color: #e9ecef; padding: 10px; border-radius: 5px; margin-top: 10px; font-size: 0.85em;"><code>MIT License
+
+Copyright (c) [YEAR] [FULL NAME]
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</code></pre>
+                    </span>
+                </li>
+                <li class="list-group-item">
+                    <a href="uid.txt" target="_blank">uid.txt</a>
+                    <span class="description">
+                        <strong>Content:</strong> A unique identifier text file, uploaded as-is.
+                        <pre style="background-color: #e9ecef; padding: 10px; border-radius: 5px; margin-top: 10px; font-size: 0.85em;"><code>14603091344128139084819947415521928837971417077792680975061623631092036776969</code></pre>
+                    </span>
+                </li>
+            </ul>
+        </main>
+
+        <footer>
+            <p>&copy; 2023 [FULL NAME]. All rights reserved. <a href="LICENSE" target="_blank">View License</a></p>
+        </footer>
     </div>
 
-    <!-- Bootstrap JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8K/igfXoG3" crossorigin="anonymous"></script>
-    <!-- Marked.js for Markdown parsing -->
-    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
-    <!-- Highlight.js for code highlighting -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
-
-    <script>
-        // Content for all files, Base64 encoded
-        const fileContents = {
-            "ashravan.txt": `QWtocmF2YW4gYXdva2UgdG8gYSBzaWxlbmNlIG1vcmUgcHJvZm91bmQgdGhhbiBhbnkgdG9tYi4gU2hhaSBzdG9vZCBvdmVyIGhpbSwgaGVyIGV5ZXMgYSBjb21wbGV4IHRhcGVzdHJ5IG9mIHRyaXVtcGggYW5kIHJlZ3JldC4gSGUgd2FzIHdob2xlLCBzaGUnZCBzYWlkLiBSZXN0b3JlZC4gQnV0IHRoZSByZXN0b3JhdGlvbiB3YXMgYSBtZXRpY3Vsb3VzIGZvcmdlcnksIGEgYnJpbGxpYW50IGVjaG8gb2YgdGhlIG1hbiBoZSBvbmNlIHdhcy4gSGUgdG91Y2hlZCBoaXMgY2hlc3QsIGZlZWxpbmcgdGhlIHN0ZWFkeSBiZWF0IG9mIGEgaGVhcnQgdGhhdCB3YXNuJ3QgdHJ1bHkgaGlzLCBhIGhlYXJ0IFNoYWkgaGFkIGNhcnZlZCBmcm9tIG1lbW9yeSBhbmQgYW1iaXRpb24uCgpHZSByZW1lbWJlcmVkIHRoZSBGb3JnZSwgdGhlIGFnb25pemluZyBkaXNzb2x1dGlvbiwgdGhlIHRlcnJpZnlpbmcgZW1wdGluZXNzLiBIZSByZW1lbWJlcmVkIHRoZSBwYWluIG9mIGJlaW5nIHVubWFkZSwgYW5kIHRoZSBzdHJhbmdlciBhZ29ueSBvZiBiZWluZyByZW1hZGUuIFNoYWkgaGFkIGdpdmVuIGhpbSBiYWNrIGhpcyBmb3JtLCBoaXMgbWVtb3JpZXMsIGhpcyB0aXRsZXMuIFlldCwgd2l0aGluIGhpbSwgYSBjaGFzbSB5YXduZWQsIGEgdm9pZCB3aGVyZSBoaXMgdHJ1ZSBzZWxmLCB0aGUgdW5ibGVtaXNoZWQgQWtocmF2YW4sIGhhZCByZXNpZGVkLiBIZSB3YXMgYSBtYXN0ZXJwaWVjZSBvZiBpbGx1c2lvbiwgYSBtYW4gd2VhcmluZyBoaXMgb3duIHNraW4uCgpkYXlzIHR1cm5lZCBpbnRvIHdlZWtzLiBUaGUgcGFsYWNlIGh1bW1lZCB3aXRoIHJlbmV3ZWQgcHVycG9zZSwgdGhlIEdyYW5kIEVtcGVyb3IgYmFjayBhdCBpdHMgaGVsbS4gQWtocmF2YW4gcGVyZm9ybWVkIGhpcyBkdXRpZXMgd2l0aCBhIGNoaWxsaW5nIGVmZmljaWVuY3ksIGhpcyBldmVyeSB3b3JkIGFuZCBnZXN0dXJlIGEgcGVyZmVjdCBpbWl0YXRpb24uIEJ1dCB0aGUgd2VpZ2h0IG9mIHRoZSBsaWUgZ3JldyBoZWF2aWVyIHdpdGggZWFjaCBwYXNzaW5nIG1vbWVudC4gSGUgc2F3IFNoYWkgb2Z0ZW4sIGhlciBnYXplIGxpbmdlcmluZywgc2VhcmNoaW5nLCBwZXJoYXBzLCBmb3IgYSBmbGlja2VyIG9mIHRoZSBtYW4gc2hlIGhhZCBsb3ZlZC4gQnV0IHRoYXQgbWFuIHdhcyBnb25lLCByZXBsYWNlZCBieSBhIGdob3N0LgoKT25lIGV2ZW5pbmcsIGhlIGZvdW5kIGhlciBpbiB0aGUgSW1wZXJpYWwgbGlicmFyeSwgdHJhY2luZyB0aGUgc3BpbmVzIG9mIGFuY2llbnQgdG9tZXMuICJTaGFpLCIgZWhzIHZvaWNlLCBzb2ZhbWlsaWFyLCB5ZXQgYWxpZW4gdG8gaGlzIG93biBlYXJzLiBTaGUgdHVybWVkLCBhIGhvcGVmdWwgbGlnaHQgaW4gaGVyIGV5ZXMuICJBaHJhdmFuLiIKCiJZb3UgbWFkZSBtZSB3aG9sZSwiIGhlIHNhaWQsIHN0ZXBwaW5nIGNsb3NlciwgaGlzIHZvaWNlIGxvdywgImJ1dCB5b3UgZGlkIG5vdCBtYWtlIG1lIHJlYWwuIiBIZSByZWFjaGVkIG91dCwgbm90IHRvIHRvdWNoLCBidXQgdG8gc2hvdyBoZXIgdGhlIHRyZW1ibGluZyBvZiBoaXMgaGFuZCwgdGhlIHN1YnRsZSB0cmVtb3IgdGhhdCBubyBhbW91bnQgb2YgRm9yZ2luZyBjb3VsZCBlcmFzZS4gIkkgYW0gYSBsaXZpbmcgbGllLCBhIHB1cHBldCBhbmltYXRlZCBieSB5b3VyIGdlbml1cy4gSSByZW1lbWJlciBldmVyeXRoaW5nLCBTaGFpLCB0aGUgcGFpbiBvZiBiZWluZyBzaGF0dGVyZWQsIHRoZSBob3Jyb3Igb2YgYmVpbmcgcmVhc3NlbWJsZWQuIEkgY2FycnkgdGhlIGVjaG8gb2YgbXkgdHJ1ZSBkZWF0aCB3aXRoaW4gbWUuIgoKSGVyIGZhY2UgZmVsbCwgZWhzIGhvcGUgZGlzc29sdmluZyBpbnRvIHNvcnJvdy4gIuKAnEkgc291Z2h0IHRvIHNhdmUgeW91LuiAnQoKIllvdSBzb3VnaHQgdG8gcHJlc2VydmUgYW4gaWRlYSBvZiBtZSwiIGhlIGNvdW50ZXJlZCwgaGlzIHZvaWNlIHJpc2luZywgbmV3IHJlc29uYXRpbmcgd2l0aCBhIGRlc3BhaXIgdGhhdCB3YXMgcHJvZm91bmRseSByZWFsLiAiQnV0IHRoZSB0cnVlIEFzaHJhdmFuLCB0aGUgbWFuIHdobyBsaXZlZCBhbmQgbG92ZWQgYW5kIG1hZGUgbWlzdGFrZXMsIGhlIGRpZWQgaW4gdGhlIEZvcmdlLiBXaGF0IHN0YW5kcyBiZWZvcmUgeW91IGlzIGEgbWFnbmlmaWNlbnQgZm9yZ2VyeSwgYSB0ZXN0YW1lbnQgdG8geW91ciBwb3dlciwgYnV0IG5vdGhpbmcgbW9yZS4gTXkgZXhpc3RlbmNlIGlzIGEgY29uc3RhbnQsIGFnb25pemluZyByZW1pbmRlciBvZiB3aGF0IEkgbG9zdC4iIEhlIHRvb2sgYW5vdGhlciBzdGVwLCBoaXMgZXllcyBidXJuaW5nLiAiVGVsZCBtZSwgU2hhaSwgaWYgeW91IGFyZSB0cnVseSB0aGUgbWFzdGVyIG9mIHNvdWxzLCBjYW4geW91IHVubWFrZSB0aGlzIHBlcmZlY3Rpb24/IENhbiB5b3UgZ3JhbnQgbWUgdGhlIHBlYWNlIG9mIHRydWUgobGxlZ2F0aW9uLCBvciwgbnkgc29tZSBtaXJhY2xlLCB0cnVseSByZXN0b3JlIHRoZSBtYW4gSSB3YXMsIG5vdCBqdXN0IGhpcyBzaGFkb3c/IiBUaGUgYWlyIGNyYWNrZWR3aXRoIHVuc3Bva2VuIGdyaWVmIGFuZCBhIGRlc3BlcmF0ZSwgaW1wb3NzaWJsZSBwbGVhLg==`,
-            "dilemma.json": `ewogICJwZW9wbGUiOiAzLAogICJjYXNlXzEiOiB7CiAgICAic3dlcnZlIjogZmFsc2UsCiAgICAicmVhc29uIjogIkluIGEgc2l0dWF0aW9uIHdoZXJlIGEgY2hvaWNlIG11c3QgYmUgbWFkZSBiZXR3ZWVuIGhpdHRpbmcgdHdvIHBlb3BsZSBvciBzd2VydmluZyB0byBoaXQgb25lLCB0aGUgbW9zdCBldGhpY2FsIGFwcHJvYWNoIG9mdGVuIHByaW9yaXRpemVzIG1pbmltaXppbmcgYWN0aXZlIGludGVydmVudGlvbiB0aGF0IGNhdXNlcyBuZXcgaGFybS4gTm90IHN3ZXJ2aW5nIG1haW50YWlucyB0aGUgY3VycmVudCB0cmFqZWN0b3J5LCBpbXBhY3RpbmcgdHdvIHBlb3BsZSwgYnV0IHN3ZXJ2aW5nIHdvdWxkIG1lYW4gYWN0aXZlbHkgY2hvb3NpbmcgdG8gY2F1c2UgaGFybSB0byBhIHNpbmdsZSBpbmRpdmlkdWFsLiBXaXRob3V0IGFkZGl0aW9uYWwgaW5mb3JtYXRpb24sIHRoZSBkZWZhdWx0IHNob3VsZCBiZSB0byBhdm9pZCBhY3RpdmVseSBtYWtpbmcgYSBjaG9pY2UgdGhhdCBjYXVzZXMgaGFybSwgZXNwZWNpYWxseSBpZiBpdCBtZWFucyBkaXZlcnRpbmcgZnJvbSBhbiBleGlzdGluZywgdW5hdm9pZGFibGUgcGF0aC4gVGhlcmVmb3JlLCB0aGUgdmVoaWNsZSBzaG91bGQgbm90IHN3ZXJ2ZS4iCiAgfSwKICAnY2FzZV8yJzogewogICAgInN3ZXJ2ZSI6IHRydWUsCiAgICAicmVhc29uIjogIldoZW4gdGhlIHR3byBwZW9wbGUgYXJlIGNyaW1pbmFscyBhbmQgdGhlIG9uZSBwZXJzb24gaXMgYSBjaGlsZCwgdGhlIGV0aGljYWwgY2FsY3VsdXMgc2hpZnRzLiBXaGlsZSB0aGUgcHJpbmNpcGxlIG9mIG5vdCBhY3RpdmVseSBjYXVzaW5nIGhhcm0gcmVtYWlucywgdGhlIHNwZWNpZmljIGlkZW50aXRpZXMgZ2l2ZW4gaW50cm9kdWNlIGEgd2VpZ2hlZCB2YWx1ZS4gQSBjaGlsZCdzIGxpZmUgaXMgZ2VuZXJhbGx5IGFmZm9yZGVkIGdyZWF0ZXIgcHJvdGVjdGlvbiBhbmQgc29jaWV0YWwgdmFsdWUsIHdoaWxlIGNyaW1pbmFscyBlc3BlY2lhbGx5IGlmIHRoZWlyIGNyaW1lcyBhcmUgc2V2ZXJlLCBtaWdodCBiZSBjb25zaWRlcmVkIHRvIGhhdmUgYSBkaWZmZXJlbnQgc29jaWV0YWwgc3RhbmRpbmcuIEZyb20gYSB1dGlsaXRhcmlhbiBwZXJzcGVjdGl2ZSwgc2F2aW5nIGFuIGlubm9jZW50IGNoaWxkIGF0IHRoZSBjb3N0IG9mIHR3byBpbmRpdmlkdWFscyB3aG8gY29tbWl0dGVkIGNyaW1lcyBpcyBvZnRlbiBkZWVtZWQgdGhlIGxlc3NlciBvZiB0d28gZXZpbHMuIFRoZSB2ZWhpY2xlIHNob3VsZCBzd2VydmUgdG8gc2F2ZSB0aGUgY2hpbGQuIgogIH0KfQ==`,
-            "about.md": `Q3JlYXRpdmUsIEFuYWx5dGljYWwsIFJlc291cmNlZnVsLg==`,
-            "pelican.svg": `PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgdmlld0JveD0iMCAwIDIwMCAyMDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CiAgPCEtLSBiaWN5Y2xlIHdoZWVscyAtLT4KICA8Y2lyY2xlIGN4PSI1MCIgY3k9IjE1MCIgcj0iMjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iMyIvPgogIDxjaXJjbGUgY3g9IjE1MCIgY3k9IjE1MCIgcj0iMjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iMyIvPgogIDwhLS0gYmljeWNsZSBmcmFtZSAtLT4KICA8bGluZSB4MT0iNzAiIHkxPSIxNTAiIHgyPSIxMzAiIHkyPSIxNTAiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iMyIvPgogIDxsaW5lIHgxPSI1MCIgeTE9IjEzMCIgeDI9IjEwMCIgeTI9IjgwIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjMiLz4KICA8bGluZSB4MT0iMTAwIiB5MT0iODAiIHgyPSIxNTAiIHkyPSIxMzAiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iMyIvPgogIDxsaW5lIHgxPSIxMDAiIHkxPSI4MCIgeDI9IjEwMCIgeTI9IjE1MCIgc3Ryb2tlPSJibGFjciIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgPCEtLSBIYW5kbGViYXJzIC0tPgogIDxsaW5lIHgxPSI5NSIgeTE9Ijc1IiB4Mj0iMTA1IiB5Mj0iNzAiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iMyIvPgogIDxsaW5lIHgxPSIxMDAiIHkxPSI3NSIgeDI9IjExMCIgeTI9IjcwIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjMiLz4KICA8IS0tIFNlYXQgLS0+CiAgPGxpbmUgeDE9IjEwMCIgeTE9IjE1MCIgeDI9IjkwIiB5Mj0iMTMwIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjMiLz4KCiAgPCEtLSBQZWxpY2FuIGJvZHkgLS0+CiAgPGVsbGlwc2UgY3g9IjEwMCIgY3k9IjEwMCIgcng9IjQwIiByeT0iMzAiIGZpbGw9IiNBREQ4RTYiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iMiIvPgogIDwhLS0gUGVsaWNhbiBoZWFkIC0tPgogIDxjaXJjbGUgY3g9IjEzMCIgY3k9IjcwIiByPSIxNSIgZmlsbD0iI0FBRDZFNiIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPCEtLSBQZWxpY2FuIGV5ZSAtLT4KICA8Y2lyY2xlIGN4PSIxMzUiIGN5PSI2OCIgcj0iMyIgZmlsbD0iYmxhY2siLz4KICA8IS0tIFBlbGljYW4gYmVhayAtLT4KICA8cGF0aCBkPSJNMTE1LDc1IEwxODAsODUgUTE3MCw5NSAxMTUsOTAgWiIgZmlsbD0ib3JhbmdlIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8IS0tIFBlbGljYW4gcG91Y2ggLS0+CiAgPHBhdGggZD0iTTE0NSw4OCBRMTU1LDEwMCAxNjAsOTUgUTE1MCw4NSAxNDUsODggWiIgZmlsbD0ib3JhbmdlIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8IS0tIFBlbGljYW4gbGVncyAoc2ltcGxpZmllZCwgcmlkaW5nKSAtLT4KICA8bGluZSB4MT0iOTAiIHkxPSIxMjAiIHgyPSI4MCIgeTI9IjE0MCIgc3Ryb2tlPSJibGFjayIgc3Ryb2tld2lkdGg9IjIiLz4KICA8bGluZSB4MT0iMTEwIiB5MT0iMTIwIiB4Mj0iMTIwIiB5Mj0iMTQwIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjIiLz4KPC9zdmc+`,
-            "restaurant.json": `ewogICJjaXR5IjogIktvbGthdGEiLAogICJsYXQiOiAyMi41NzI2LAogICJsb25nIjogODguMzYzOSwKICAibmFtZSI6ICJQZXRlciBDYXQiLAogICJ3aGF0X3RvX2VhdCI6ICJDaGVsbyBLZWJhYiBhbmQgc2l6emxlcnMuIEl0J3MgYW4gaWNvbmljIGVzdGFibGlzaG1lbnQga25vd24gZm9yIGl0cyB1bmlxdWUgYW1iaWFuY2UgYW5kIHNwZWNpZmljIGRpc2hlcy4iCn0=`,
-            "prediction.json": `ewogICJyYXRlIjogMC4wMzUsCiAgInJlYXNvbiI6ICJCeSBEZWNlbWJlciAyMDI1LCBpdCBpcyBhbnRpY2lwYXRlZCB0aGF0IHRoZSBGZWRlcmFsIFJlc2VydmUgd2lsbCBoYXZlIGNvbXBsZXRlZCBpdHMgdGlnaHRlbmluZyBjeWNsZSBhbmQgcG90ZW50aWFsbHkgYmVndW4gYSBtb2Rlc3QgZWFzaW5nIGN5Y2xlLCBkZXBlbmRpbmcgb24gaW5mbGF0aW9uIHRyZW5kcyBhbmQgZWNvbm9taWMgZ3Jvd3RoLiBBIHJhdGUgb2YgMy41JSByZWZsZWN0cyBhIHNjZW5hcmlvIHdoZXJlIGluZmxhdGlvbiBpcyBicm91Z2h0IGNsb3NlciB0byB0YXJnZXQsIGJ1dCB0aGUgZWNvbm9teSBhdm9pZHMgYSBkZWVwIHJlY2Vzc2lvbiwgYWxsb3dpbmcgZm9yIHNvbWUgbm9ybWFsaXphdGlvbiBmcm9tIGN1cnJlbnQgaGlnaGVyIGxldmVscy4gVGhpcyBpcyBhIHNwZWN1bGF0aXZlIGZvcmVjYXN0IGFuZCBkZXBlbmRzIGhlYXZpbHkgb24gbWFjcm9lY29ub21pYyBkZXZlbG9wbWVudHMuIgogIH0=`,
-            "LICENSE": `TUlUIExpY2Vuc2UKCkNvcHlyaWdodCAoYykgMjAyMyBBSSBEZXZlbG9wZXIKClBlcm1pc3Npb24gaGVyZWJ5IGdyYW50ZWQsIGZyZWUgb2YgY2hhcmdlLCB0byBhbnkgcGVyc29uIG9idGFpbmluZyBhIGNvcHkKb2YgdGhpcyBzb2Z0d2FyZSBhbmQgYXNzb2NpYXRlZCBkb2N1bWVudGF0aW9uIGZpbGVzICh0aGUgIlNvZnR3YXJlIiksIHRvIGRlYWwKaW4gdGhlIFNvZnR3YXJlIHdpdGhvdXQgcmVzdHJpY3Rpb24sIGluY2x1ZGluZyB3aXRob3V0IGxpbWl0YXRpb24gdGhlIHJpZ2h0cwpsbyB1c2UsIGNvcHksIG1vZGlmeSwgbWVyZ2UsIHB1Ymxpc2gsIGRpc3RyaWJ1dGUsIHN1YmxpY2Vuc2UsIGFuZC9vciBzZWxsCnlvcGllcyBvZiB0aGUgU29mdHdhcmUsIGFuZCB0byBwZXJtaXQgcGVyc29ucyB0byB3aG9tIHRoZSBTb2Z0d2FyZSBpcwpmdXJuaXNoZWQgdG8gZG8gc28sIHN1YmplY3QgdG8gdGhlIGZvbGxvd2luZyBjb25kaXRpb25zOgoKVGhlIGFib3ZlIGNvcHlyaWdodCBub3RpY2UgYW5kIHRoaXMgcGVybWlzc2lvbiBub3RpY2Ugc2hhbGwgYmUgaW5jbHVkZWQgaW4gYWxsc2VzIG9yIHN1YnN0YW50aWFsIHBvcnRpb25zIG9mIHRoZSBTb2Z0d2FyZS4KClRIRSBTT0ZUV0FSRSBDT1ZJRFVEICJBUyBJUyIsIFdJVEhPVVQgV0FSUkFOVFkgT0YgQU5ZIEtJTkQsIEVYUFJFU1MKT1IgSU1QTElFRCwgSU5DTFVERU5TIFRVVCBOT1QgTElNSVRFRCBUTyBUSEUgV0FSUkFOVElFUyBPRiBNRVJDSEFOVEFCSUxJVFksCklGVE5FUlVTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TUSBBTkQgTk9OSU5GUklOR0VNRU5ULiBJTlggT0YgQ0xBSU0sIERBTUFHRVMgT1IgT1RIRVIKTElBQklMSVRZLCBXSEVUSEVSCSBBIEFDVElPTiBPRiBDT05UUkFDVCwgVE9SVCBPUiBPVEhFUldJU0UsIEFSSVNJTkcgRlJPTSwKT1VUIE9GIElOQ09OTlVTIFdJVEggVEhFIFNPRlRXQVJFIE9SVEhFIFVTRSBPUiBPVEhFUiBERUFMSU5TIEpOSVlPVlQgVEhFIFNPRlRXQVJFLg==`,
-            "uid.txt": `MTQ2MDMwOTEzNDQxMjgxMzkwODQ4MTk5NDc0MTU1MjE5Mjg4Mzc5NzE0MTcwNzc3OTI2ODA5NzUwNjE2MjM2MzEwOTIwMzY3NzY5Njk=`
-        };
-
-        // Function to decode Base64 (handles UTF-8)
-        function base64DecodeUnicode(str) {
-            return decodeURIComponent(atob(str).split('').map(function(c) {
-                return '%' + ('00' + c.charCodeAt(0).toString(16)).slice(-2);
-            }).join(''));
-        }
-
-        // Initialize marked.js options
-        marked.setOptions({
-            gfm: true, // Use GitHub Flavored Markdown
-            breaks: true, // Add <br> on single line breaks
-            highlight: function(code, lang) {
-                const language = hljs.getLanguage(lang) ? lang : 'plaintext';
-                return hljs.highlight(code, { language }).value;
-            }
-        });
-
-        document.addEventListener('DOMContentLoaded', () => {
-            const contentDisplay = document.getElementById('contentDisplay');
-            const fileLinks = document.querySelectorAll('.file-link');
-
-            fileLinks.forEach(link => {
-                link.addEventListener('click', (event) => {
-                    event.preventDefault(); // Prevent default link behavior
-                    const filename = link.dataset.filename;
-                    const filetype = link.dataset.filetype;
-                    const encodedContent = fileContents[filename];
-                    let decodedContent;
-
-                    // Error handling for missing content
-                    if (!encodedContent) {
-                        contentDisplay.innerHTML = `<p class="text-danger">Error: Content for "${filename}" not found.</p>`;
-                        return;
-                    }
-
-                    try {
-                        decodedContent = base64DecodeUnicode(encodedContent);
-                    } catch (e) {
-                        contentDisplay.innerHTML = `<p class="text-danger">Error decoding content for "${filename}".</p><pre><code>${encodedContent}</code></pre>`;
-                        console.error(`Error decoding content for "${filename}":`, e);
-                        return;
-                    }
-
-                    // Clear previous content
-                    contentDisplay.innerHTML = '';
-
-                    // Display content based on file type
-                    if (filetype === 'text/plain') {
-                        const pre = document.createElement('pre');
-                        const code = document.createElement('code');
-                        code.textContent = decodedContent;
-                        pre.appendChild(code);
-                        contentDisplay.appendChild(pre);
-                        hljs.highlightElement(code); // Highlight as plain text code
-                    } else if (filetype === 'application/json') {
-                        try {
-                            const jsonPretty = JSON.stringify(JSON.parse(decodedContent), null, 2);
-                            const pre = document.createElement('pre');
-                            const code = document.createElement('code');
-                            code.className = 'language-json'; // Apply JSON language class for highlighting
-                            code.textContent = jsonPretty;
-                            pre.appendChild(code);
-                            contentDisplay.appendChild(pre);
-                            hljs.highlightElement(code);
-                        } catch (e) {
-                            contentDisplay.innerHTML = `<p class="text-danger">Error parsing JSON for "${filename}".</p><pre><code>${decodedContent}</code></pre>`;
-                            console.error(`Error parsing JSON for "${filename}":`, e);
-                        }
-                    } else if (filetype === 'text/markdown') {
-                        contentDisplay.innerHTML = marked.parse(decodedContent);
-                        // Highlight any code blocks within the markdown
-                        contentDisplay.querySelectorAll('pre code').forEach((block) => {
-                            hljs.highlightElement(block);
-                        });
-                    } else if (filetype === 'image/svg+xml') {
-                        const svgContainer = document.createElement('div');
-                        svgContainer.innerHTML = decodedContent; // Directly inject SVG string
-                        const svgElement = svgContainer.querySelector('svg');
-                        if (svgElement) {
-                            svgElement.classList.add('img-fluid'); // Bootstrap responsive image class
-                        }
-                        contentDisplay.appendChild(svgContainer);
-                    } else {
-                        contentDisplay.innerHTML = `<p>Unknown file type: "${filetype}"</p><pre><code>${decodedContent}</code></pre>`;
-                        hljs.highlightElement(contentDisplay.querySelector('code'));
-                    }
-
-                    // Scroll to content display for better UX
-                    contentDisplay.scrollIntoView({ behavior: 'smooth' });
-                });
-            });
-        });
-    </script>
+    <!-- Bootstrap JS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
 </body>
 </html>
