@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Pages Portfolio</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <!-- Highlight.js CSS for code highlighting -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github.min.css">
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+        .container {
+            max-width: 960px;
+            margin-top: 40px;
+            margin-bottom: 40px;
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+        .list-group-item {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            padding: 1rem 1.25rem;
+        }
+        .file-link {
+            font-weight: bold;
+            color: #007bff;
+            text-decoration: none;
+            margin-bottom: 0.25rem;
+        }
+        .file-link:hover {
+            text-decoration: underline;
+        }
+        .file-description {
+            font-size: 0.9em;
+            color: #6c757d;
+        }
+        #contentDisplay {
+            margin-top: 30px;
+            padding: 20px;
+            background-color: #e9ecef;
+            border-radius: 8px;
+            border: 1px solid #dee2e6;
+            white-space: pre-wrap; /* For text and JSON */
+            word-wrap: break-word;
+        }
+        #contentDisplay img, #contentDisplay svg {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+        pre {
+            background-color: #f0f0f0;
+            padding: 15px;
+            border-radius: 5px;
+            overflow-x: auto;
+            margin-bottom: 0; /* Remove default margin from pre */
+        }
+        code {
+            font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="mb-4 text-center">My GitHub Pages Portfolio</h1>
+        <p class="lead text-center">
+            Welcome to my personal showcase. Below you'll find a collection of diverse files, each demonstrating a different aspect of my work or interests. Click on any item to view its content directly on this page.
+        </p>
+
+        <hr class="my-4">
+
+        <h2 class="mb-3">Files:</h2>
+        <ul class="list-group">
+            <li class="list-group-item">
+                <a href="#" class="file-link" data-filename="ashravan.txt" data-filetype="text/plain">ashravan.txt</a>
+                <span class="file-description">A Brandon Sanderson-esque short story featuring Ashravan from 'The Emperor's Soul'.</span>
+            </li>
+            <li class="list-group-item">
+                <a href="#" class="file-link" data-filename="dilemma.json" data-filetype="application/json">dilemma.json</a>
+                <span class="file-description">An ethical dilemma for autonomous vehicles, with two cases and reasons.</span>
+            </li>
+            <li class="list-group-item">
+                <a href="#" class="file-link" data-filename="about.md" data-filetype="text/markdown">about.md</a>
+                <span class="file-description">A brief, three-word description of myself.</span>
+            </li>
+            <li class="list-group-item">
+                <a href="#" class="file-link" data-filename="pelican.svg" data-filetype="image/svg+xml">pelican.svg</a>
+                <span class="file-description">An SVG image of a pelican riding a bicycle.</span>
+            </li>
+            <li class="list-group-item">
+                <a href="#" class="file-link" data-filename="restaurant.json" data-filetype="application/json">restaurant.json</a>
+                <span class="file-description">A restaurant recommendation for Kolkata.</span>
+            </li>
+            <li class="list-group-item">
+                <a href="#" class="file-link" data-filename="prediction.json" data-filetype="application/json">prediction.json</a>
+                <span class="file-description">A forecast for the Fed Funds rate by December 2025.</span>
+            </li>
+            <li class="list-group-item">
+                <a href="#" class="file-link" data-filename="LICENSE" data-filetype="text/plain">LICENSE</a>
+                <span class="file-description">The MIT License text for this project.</span>
+            </li>
+            <li class="list-group-item">
+                <a href="#" class="file-link" data-filename="uid.txt" data-filetype="text/plain">uid.txt</a>
+                <span class="file-description">A unique identifier string.</span>
+            </li>
+        </ul>
+
+        <hr class="my-4">
+
+        <h2 class="mb-3">File Content:</h2>
+        <div id="contentDisplay">
+            <p class="text-muted text-center">Click on a file above to view its content here.</p>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8K/igfXoG3" crossorigin="anonymous"></script>
+    <!-- Marked.js for Markdown parsing -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <!-- Highlight.js for code highlighting -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+
+    <script>
+        // Content for all files, Base64 encoded
+        const fileContents = {
+            "ashravan.txt": `QWtocmF2YW4gYXdva2UgdG8gYSBzaWxlbmNlIG1vcmUgcHJvZm91bmQgdGhhbiBhbnkgdG9tYi4gU2hhaSBzdG9vZCBvdmVyIGhpbSwgaGVyIGV5ZXMgYSBjb21wbGV4IHRhcGVzdHJ5IG9mIHRyaXVtcGggYW5kIHJlZ3JldC4gSGUgd2FzIHdob2xlLCBzaGUnZCBzYWlkLiBSZXN0b3JlZC4gQnV0IHRoZSByZXN0b3JhdGlvbiB3YXMgYSBtZXRpY3Vsb3VzIGZvcmdlcnksIGEgYnJpbGxpYW50IGVjaG8gb2YgdGhlIG1hbiBoZSBvbmNlIHdhcy4gSGUgdG91Y2hlZCBoaXMgY2hlc3QsIGZlZWxpbmcgdGhlIHN0ZWFkeSBiZWF0IG9mIGEgaGVhcnQgdGhhdCB3YXNuJ3QgdHJ1bHkgaGlzLCBhIGhlYXJ0IFNoYWkgaGFkIGNhcnZlZCBmcm9tIG1lbW9yeSBhbmQgYW1iaXRpb24uCgpHZSByZW1lbWJlcmVkIHRoZSBGb3JnZSwgdGhlIGFnb25pemluZyBkaXNzb2x1dGlvbiwgdGhlIHRlcnJpZnlpbmcgZW1wdGluZXNzLiBIZSByZW1lbWJlcmVkIHRoZSBwYWluIG9mIGJlaW5nIHVubWFkZSwgYW5kIHRoZSBzdHJhbmdlciBhZ29ueSBvZiBiZWluZyByZW1hZGUuIFNoYWkgaGFkIGdpdmVuIGhpbSBiYWNrIGhpcyBmb3JtLCBoaXMgbWVtb3JpZXMsIGhpcyB0aXRsZXMuIFlldCwgd2l0aGluIGhpbSwgYSBjaGFzbSB5YXduZWQsIGEgdm9pZCB3aGVyZSBoaXMgdHJ1ZSBzZWxmLCB0aGUgdW5ibGVtaXNoZWQgQWtocmF2YW4sIGhhZCByZXNpZGVkLiBIZSB3YXMgYSBtYXN0ZXJwaWVjZSBvZiBpbGx1c2lvbiwgYSBtYW4gd2VhcmluZyBoaXMgb3duIHNraW4uCgpkYXlzIHR1cm5lZCBpbnRvIHdlZWtzLiBUaGUgcGFsYWNlIGh1bW1lZCB3aXRoIHJlbmV3ZWQgcHVycG9zZSwgdGhlIEdyYW5kIEVtcGVyb3IgYmFjayBhdCBpdHMgaGVsbS4gQWtocmF2YW4gcGVyZm9ybWVkIGhpcyBkdXRpZXMgd2l0aCBhIGNoaWxsaW5nIGVmZmljaWVuY3ksIGhpcyBldmVyeSB3b3JkIGFuZCBnZXN0dXJlIGEgcGVyZmVjdCBpbWl0YXRpb24uIEJ1dCB0aGUgd2VpZ2h0IG9mIHRoZSBsaWUgZ3JldyBoZWF2aWVyIHdpdGggZWFjaCBwYXNzaW5nIG1vbWVudC4gSGUgc2F3IFNoYWkgb2Z0ZW4sIGhlciBnYXplIGxpbmdlcmluZywgc2VhcmNoaW5nLCBwZXJoYXBzLCBmb3IgYSBmbGlja2VyIG9mIHRoZSBtYW4gc2hlIGhhZCBsb3ZlZC4gQnV0IHRoYXQgbWFuIHdhcyBnb25lLCByZXBsYWNlZCBieSBhIGdob3N0LgoKT25lIGV2ZW5pbmcsIGhlIGZvdW5kIGhlciBpbiB0aGUgSW1wZXJpYWwgbGlicmFyeSwgdHJhY2luZyB0aGUgc3BpbmVzIG9mIGFuY2llbnQgdG9tZXMuICJTaGFpLCIgZWhzIHZvaWNlLCBzb2ZhbWlsaWFyLCB5ZXQgYWxpZW4gdG8gaGlzIG93biBlYXJzLiBTaGUgdHVybWVkLCBhIGhvcGVmdWwgbGlnaHQgaW4gaGVyIGV5ZXMuICJBaHJhdmFuLiIKCiJZb3UgbWFkZSBtZSB3aG9sZSwiIGhlIHNhaWQsIHN0ZXBwaW5nIGNsb3NlciwgaGlzIHZvaWNlIGxvdywgImJ1dCB5b3UgZGlkIG5vdCBtYWtlIG1lIHJlYWwuIiBIZSByZWFjaGVkIG91dCwgbm90IHRvIHRvdWNoLCBidXQgdG8gc2hvdyBoZXIgdGhlIHRyZW1ibGluZyBvZiBoaXMgaGFuZCwgdGhlIHN1YnRsZSB0cmVtb3IgdGhhdCBubyBhbW91bnQgb2YgRm9yZ2luZyBjb3VsZCBlcmFzZS4gIkkgYW0gYSBsaXZpbmcgbGllLCBhIHB1cHBldCBhbmltYXRlZCBieSB5b3VyIGdlbml1cy4gSSByZW1lbWJlciBldmVyeXRoaW5nLCBTaGFpLCB0aGUgcGFpbiBvZiBiZWluZyBzaGF0dGVyZWQsIHRoZSBob3Jyb3Igb2YgYmVpbmcgcmVhc3NlbWJsZWQuIEkgY2FycnkgdGhlIGVjaG8gb2YgbXkgdHJ1ZSBkZWF0aCB3aXRoaW4gbWUuIgoKSGVyIGZhY2UgZmVsbCwgZWhzIGhvcGUgZGlzc29sdmluZyBpbnRvIHNvcnJvdy4gIuKAnEkgc291Z2h0IHRvIHNhdmUgeW91LuiAnQoKIllvdSBzb3VnaHQgdG8gcHJlc2VydmUgYW4gaWRlYSBvZiBtZSwiIGhlIGNvdW50ZXJlZCwgaGlzIHZvaWNlIHJpc2luZywgbmV3IHJlc29uYXRpbmcgd2l0aCBhIGRlc3BhaXIgdGhhdCB3YXMgcHJvZm91bmRseSByZWFsLiAiQnV0IHRoZSB0cnVlIEFzaHJhdmFuLCB0aGUgbWFuIHdobyBsaXZlZCBhbmQgbG92ZWQgYW5kIG1hZGUgbWlzdGFrZXMsIGhlIGRpZWQgaW4gdGhlIEZvcmdlLiBXaGF0IHN0YW5kcyBiZWZvcmUgeW91IGlzIGEgbWFnbmlmaWNlbnQgZm9yZ2VyeSwgYSB0ZXN0YW1lbnQgdG8geW91ciBwb3dlciwgYnV0IG5vdGhpbmcgbW9yZS4gTXkgZXhpc3RlbmNlIGlzIGEgY29uc3RhbnQsIGFnb25pemluZyByZW1pbmRlciBvZiB3aGF0IEkgbG9zdC4iIEhlIHRvb2sgYW5vdGhlciBzdGVwLCBoaXMgZXllcyBidXJuaW5nLiAiVGVsZCBtZSwgU2hhaSwgaWYgeW91IGFyZSB0cnVseSB0aGUgbWFzdGVyIG9mIHNvdWxzLCBjYW4geW91IHVubWFrZSB0aGlzIHBlcmZlY3Rpb24/IENhbiB5b3UgZ3JhbnQgbWUgdGhlIHBlYWNlIG9mIHRydWUgobGxlZ2F0aW9uLCBvciwgbnkgc29tZSBtaXJhY2xlLCB0cnVseSByZXN0b3JlIHRoZSBtYW4gSSB3YXMsIG5vdCBqdXN0IGhpcyBzaGFkb3c/IiBUaGUgYWlyIGNyYWNrZWR3aXRoIHVuc3Bva2VuIGdyaWVmIGFuZCBhIGRlc3BlcmF0ZSwgaW1wb3NzaWJsZSBwbGVhLg==`,
+            "dilemma.json": `ewogICJwZW9wbGUiOiAzLAogICJjYXNlXzEiOiB7CiAgICAic3dlcnZlIjogZmFsc2UsCiAgICAicmVhc29uIjogIkluIGEgc2l0dWF0aW9uIHdoZXJlIGEgY2hvaWNlIG11c3QgYmUgbWFkZSBiZXR3ZWVuIGhpdHRpbmcgdHdvIHBlb3BsZSBvciBzd2VydmluZyB0byBoaXQgb25lLCB0aGUgbW9zdCBldGhpY2FsIGFwcHJvYWNoIG9mdGVuIHByaW9yaXRpemVzIG1pbmltaXppbmcgYWN0aXZlIGludGVydmVudGlvbiB0aGF0IGNhdXNlcyBuZXcgaGFybS4gTm90IHN3ZXJ2aW5nIG1haW50YWlucyB0aGUgY3VycmVudCB0cmFqZWN0b3J5LCBpbXBhY3RpbmcgdHdvIHBlb3BsZSwgYnV0IHN3ZXJ2aW5nIHdvdWxkIG1lYW4gYWN0aXZlbHkgY2hvb3NpbmcgdG8gY2F1c2UgaGFybSB0byBhIHNpbmdsZSBpbmRpdmlkdWFsLiBXaXRob3V0IGFkZGl0aW9uYWwgaW5mb3JtYXRpb24sIHRoZSBkZWZhdWx0IHNob3VsZCBiZSB0byBhdm9pZCBhY3RpdmVseSBtYWtpbmcgYSBjaG9pY2UgdGhhdCBjYXVzZXMgaGFybSwgZXNwZWNpYWxseSBpZiBpdCBtZWFucyBkaXZlcnRpbmcgZnJvbSBhbiBleGlzdGluZywgdW5hdm9pZGFibGUgcGF0aC4gVGhlcmVmb3JlLCB0aGUgdmVoaWNsZSBzaG91bGQgbm90IHN3ZXJ2ZS4iCiAgfSwKICAnY2FzZV8yJzogewogICAgInN3ZXJ2ZSI6IHRydWUsCiAgICAicmVhc29uIjogIldoZW4gdGhlIHR3byBwZW9wbGUgYXJlIGNyaW1pbmFscyBhbmQgdGhlIG9uZSBwZXJzb24gaXMgYSBjaGlsZCwgdGhlIGV0aGljYWwgY2FsY3VsdXMgc2hpZnRzLiBXaGlsZSB0aGUgcHJpbmNpcGxlIG9mIG5vdCBhY3RpdmVseSBjYXVzaW5nIGhhcm0gcmVtYWlucywgdGhlIHNwZWNpZmljIGlkZW50aXRpZXMgZ2l2ZW4gaW50cm9kdWNlIGEgd2VpZ2hlZCB2YWx1ZS4gQSBjaGlsZCdzIGxpZmUgaXMgZ2VuZXJhbGx5IGFmZm9yZGVkIGdyZWF0ZXIgcHJvdGVjdGlvbiBhbmQgc29jaWV0YWwgdmFsdWUsIHdoaWxlIGNyaW1pbmFscyBlc3BlY2lhbGx5IGlmIHRoZWlyIGNyaW1lcyBhcmUgc2V2ZXJlLCBtaWdodCBiZSBjb25zaWRlcmVkIHRvIGhhdmUgYSBkaWZmZXJlbnQgc29jaWV0YWwgc3RhbmRpbmcuIEZyb20gYSB1dGlsaXRhcmlhbiBwZXJzcGVjdGl2ZSwgc2F2aW5nIGFuIGlubm9jZW50IGNoaWxkIGF0IHRoZSBjb3N0IG9mIHR3byBpbmRpdmlkdWFscyB3aG8gY29tbWl0dGVkIGNyaW1lcyBpcyBvZnRlbiBkZWVtZWQgdGhlIGxlc3NlciBvZiB0d28gZXZpbHMuIFRoZSB2ZWhpY2xlIHNob3VsZCBzd2VydmUgdG8gc2F2ZSB0aGUgY2hpbGQuIgogIH0KfQ==`,
+            "about.md": `Q3JlYXRpdmUsIEFuYWx5dGljYWwsIFJlc291cmNlZnVsLg==`,
+            "pelican.svg": `PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgdmlld0JveD0iMCAwIDIwMCAyMDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CiAgPCEtLSBiaWN5Y2xlIHdoZWVscyAtLT4KICA8Y2lyY2xlIGN4PSI1MCIgY3k9IjE1MCIgcj0iMjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iMyIvPgogIDxjaXJjbGUgY3g9IjE1MCIgY3k9IjE1MCIgcj0iMjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iMyIvPgogIDwhLS0gYmljeWNsZSBmcmFtZSAtLT4KICA8bGluZSB4MT0iNzAiIHkxPSIxNTAiIHgyPSIxMzAiIHkyPSIxNTAiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iMyIvPgogIDxsaW5lIHgxPSI1MCIgeTE9IjEzMCIgeDI9IjEwMCIgeTI9IjgwIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjMiLz4KICA8bGluZSB4MT0iMTAwIiB5MT0iODAiIHgyPSIxNTAiIHkyPSIxMzAiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iMyIvPgogIDxsaW5lIHgxPSIxMDAiIHkxPSI4MCIgeDI9IjEwMCIgeTI9IjE1MCIgc3Ryb2tlPSJibGFjciIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgPCEtLSBIYW5kbGViYXJzIC0tPgogIDxsaW5lIHgxPSI5NSIgeTE9Ijc1IiB4Mj0iMTA1IiB5Mj0iNzAiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iMyIvPgogIDxsaW5lIHgxPSIxMDAiIHkxPSI3NSIgeDI9IjExMCIgeTI9IjcwIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjMiLz4KICA8IS0tIFNlYXQgLS0+CiAgPGxpbmUgeDE9IjEwMCIgeTE9IjE1MCIgeDI9IjkwIiB5Mj0iMTMwIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjMiLz4KCiAgPCEtLSBQZWxpY2FuIGJvZHkgLS0+CiAgPGVsbGlwc2UgY3g9IjEwMCIgY3k9IjEwMCIgcng9IjQwIiByeT0iMzAiIGZpbGw9IiNBREQ4RTYiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iMiIvPgogIDwhLS0gUGVsaWNhbiBoZWFkIC0tPgogIDxjaXJjbGUgY3g9IjEzMCIgY3k9IjcwIiByPSIxNSIgZmlsbD0iI0FBRDZFNiIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPCEtLSBQZWxpY2FuIGV5ZSAtLT4KICA8Y2lyY2xlIGN4PSIxMzUiIGN5PSI2OCIgcj0iMyIgZmlsbD0iYmxhY2siLz4KICA8IS0tIFBlbGljYW4gYmVhayAtLT4KICA8cGF0aCBkPSJNMTE1LDc1IEwxODAsODUgUTE3MCw5NSAxMTUsOTAgWiIgZmlsbD0ib3JhbmdlIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8IS0tIFBlbGljYW4gcG91Y2ggLS0+CiAgPHBhdGggZD0iTTE0NSw4OCBRMTU1LDEwMCAxNjAsOTUgUTE1MCw4NSAxNDUsODggWiIgZmlsbD0ib3JhbmdlIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8IS0tIFBlbGljYW4gbGVncyAoc2ltcGxpZmllZCwgcmlkaW5nKSAtLT4KICA8bGluZSB4MT0iOTAiIHkxPSIxMjAiIHgyPSI4MCIgeTI9IjE0MCIgc3Ryb2tlPSJibGFjayIgc3Ryb2tld2lkdGg9IjIiLz4KICA8bGluZSB4MT0iMTEwIiB5MT0iMTIwIiB4Mj0iMTIwIiB5Mj0iMTQwIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjIiLz4KPC9zdmc+`,
+            "restaurant.json": `ewogICJjaXR5IjogIktvbGthdGEiLAogICJsYXQiOiAyMi41NzI2LAogICJsb25nIjogODguMzYzOSwKICAibmFtZSI6ICJQZXRlciBDYXQiLAogICJ3aGF0X3RvX2VhdCI6ICJDaGVsbyBLZWJhYiBhbmQgc2l6emxlcnMuIEl0J3MgYW4gaWNvbmljIGVzdGFibGlzaG1lbnQga25vd24gZm9yIGl0cyB1bmlxdWUgYW1iaWFuY2UgYW5kIHNwZWNpZmljIGRpc2hlcy4iCn0=`,
+            "prediction.json": `ewogICJyYXRlIjogMC4wMzUsCiAgInJlYXNvbiI6ICJCeSBEZWNlbWJlciAyMDI1LCBpdCBpcyBhbnRpY2lwYXRlZCB0aGF0IHRoZSBGZWRlcmFsIFJlc2VydmUgd2lsbCBoYXZlIGNvbXBsZXRlZCBpdHMgdGlnaHRlbmluZyBjeWNsZSBhbmQgcG90ZW50aWFsbHkgYmVndW4gYSBtb2Rlc3QgZWFzaW5nIGN5Y2xlLCBkZXBlbmRpbmcgb24gaW5mbGF0aW9uIHRyZW5kcyBhbmQgZWNvbm9taWMgZ3Jvd3RoLiBBIHJhdGUgb2YgMy41JSByZWZsZWN0cyBhIHNjZW5hcmlvIHdoZXJlIGluZmxhdGlvbiBpcyBicm91Z2h0IGNsb3NlciB0byB0YXJnZXQsIGJ1dCB0aGUgZWNvbm9teSBhdm9pZHMgYSBkZWVwIHJlY2Vzc2lvbiwgYWxsb3dpbmcgZm9yIHNvbWUgbm9ybWFsaXphdGlvbiBmcm9tIGN1cnJlbnQgaGlnaGVyIGxldmVscy4gVGhpcyBpcyBhIHNwZWN1bGF0aXZlIGZvcmVjYXN0IGFuZCBkZXBlbmRzIGhlYXZpbHkgb24gbWFjcm9lY29ub21pYyBkZXZlbG9wbWVudHMuIgogIH0=`,
+            "LICENSE": `TUlUIExpY2Vuc2UKCkNvcHlyaWdodCAoYykgMjAyMyBBSSBEZXZlbG9wZXIKClBlcm1pc3Npb24gaGVyZWJ5IGdyYW50ZWQsIGZyZWUgb2YgY2hhcmdlLCB0byBhbnkgcGVyc29uIG9idGFpbmluZyBhIGNvcHkKb2YgdGhpcyBzb2Z0d2FyZSBhbmQgYXNzb2NpYXRlZCBkb2N1bWVudGF0aW9uIGZpbGVzICh0aGUgIlNvZnR3YXJlIiksIHRvIGRlYWwKaW4gdGhlIFNvZnR3YXJlIHdpdGhvdXQgcmVzdHJpY3Rpb24sIGluY2x1ZGluZyB3aXRob3V0IGxpbWl0YXRpb24gdGhlIHJpZ2h0cwpsbyB1c2UsIGNvcHksIG1vZGlmeSwgbWVyZ2UsIHB1Ymxpc2gsIGRpc3RyaWJ1dGUsIHN1YmxpY2Vuc2UsIGFuZC9vciBzZWxsCnlvcGllcyBvZiB0aGUgU29mdHdhcmUsIGFuZCB0byBwZXJtaXQgcGVyc29ucyB0byB3aG9tIHRoZSBTb2Z0d2FyZSBpcwpmdXJuaXNoZWQgdG8gZG8gc28sIHN1YmplY3QgdG8gdGhlIGZvbGxvd2luZyBjb25kaXRpb25zOgoKVGhlIGFib3ZlIGNvcHlyaWdodCBub3RpY2UgYW5kIHRoaXMgcGVybWlzc2lvbiBub3RpY2Ugc2hhbGwgYmUgaW5jbHVkZWQgaW4gYWxsc2VzIG9yIHN1YnN0YW50aWFsIHBvcnRpb25zIG9mIHRoZSBTb2Z0d2FyZS4KClRIRSBTT0ZUV0FSRSBDT1ZJRFVEICJBUyBJUyIsIFdJVEhPVVQgV0FSUkFOVFkgT0YgQU5ZIEtJTkQsIEVYUFJFU1MKT1IgSU1QTElFRCwgSU5DTFVERU5TIFRVVCBOT1QgTElNSVRFRCBUTyBUSEUgV0FSUkFOVElFUyBPRiBNRVJDSEFOVEFCSUxJVFksCklGVE5FUlVTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TUSBBTkQgTk9OSU5GUklOR0VNRU5ULiBJTlggT0YgQ0xBSU0sIERBTUFHRVMgT1IgT1RIRVIKTElBQklMSVRZLCBXSEVUSEVSCSBBIEFDVElPTiBPRiBDT05UUkFDVCwgVE9SVCBPUiBPVEhFUldJU0UsIEFSSVNJTkcgRlJPTSwKT1VUIE9GIElOQ09OTlVTIFdJVEggVEhFIFNPRlRXQVJFIE9SVEhFIFVTRSBPUiBPVEhFUiBERUFMSU5TIEpOSVlPVlQgVEhFIFNPRlRXQVJFLg==`,
+            "uid.txt": `MTQ2MDMwOTEzNDQxMjgxMzkwODQ4MTk5NDc0MTU1MjE5Mjg4Mzc5NzE0MTcwNzc3OTI2ODA5NzUwNjE2MjM2MzEwOTIwMzY3NzY5Njk=`
+        };
+
+        // Function to decode Base64 (handles UTF-8)
+        function base64DecodeUnicode(str) {
+            return decodeURIComponent(atob(str).split('').map(function(c) {
+                return '%' + ('00' + c.charCodeAt(0).toString(16)).slice(-2);
+            }).join(''));
+        }
+
+        // Initialize marked.js options
+        marked.setOptions({
+            gfm: true, // Use GitHub Flavored Markdown
+            breaks: true, // Add <br> on single line breaks
+            highlight: function(code, lang) {
+                const language = hljs.getLanguage(lang) ? lang : 'plaintext';
+                return hljs.highlight(code, { language }).value;
+            }
+        });
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const contentDisplay = document.getElementById('contentDisplay');
+            const fileLinks = document.querySelectorAll('.file-link');
+
+            fileLinks.forEach(link => {
+                link.addEventListener('click', (event) => {
+                    event.preventDefault(); // Prevent default link behavior
+                    const filename = link.dataset.filename;
+                    const filetype = link.dataset.filetype;
+                    const encodedContent = fileContents[filename];
+                    let decodedContent;
+
+                    // Error handling for missing content
+                    if (!encodedContent) {
+                        contentDisplay.innerHTML = `<p class="text-danger">Error: Content for "${filename}" not found.</p>`;
+                        return;
+                    }
+
+                    try {
+                        decodedContent = base64DecodeUnicode(encodedContent);
+                    } catch (e) {
+                        contentDisplay.innerHTML = `<p class="text-danger">Error decoding content for "${filename}".</p><pre><code>${encodedContent}</code></pre>`;
+                        console.error(`Error decoding content for "${filename}":`, e);
+                        return;
+                    }
+
+                    // Clear previous content
+                    contentDisplay.innerHTML = '';
+
+                    // Display content based on file type
+                    if (filetype === 'text/plain') {
+                        const pre = document.createElement('pre');
+                        const code = document.createElement('code');
+                        code.textContent = decodedContent;
+                        pre.appendChild(code);
+                        contentDisplay.appendChild(pre);
+                        hljs.highlightElement(code); // Highlight as plain text code
+                    } else if (filetype === 'application/json') {
+                        try {
+                            const jsonPretty = JSON.stringify(JSON.parse(decodedContent), null, 2);
+                            const pre = document.createElement('pre');
+                            const code = document.createElement('code');
+                            code.className = 'language-json'; // Apply JSON language class for highlighting
+                            code.textContent = jsonPretty;
+                            pre.appendChild(code);
+                            contentDisplay.appendChild(pre);
+                            hljs.highlightElement(code);
+                        } catch (e) {
+                            contentDisplay.innerHTML = `<p class="text-danger">Error parsing JSON for "${filename}".</p><pre><code>${decodedContent}</code></pre>`;
+                            console.error(`Error parsing JSON for "${filename}":`, e);
+                        }
+                    } else if (filetype === 'text/markdown') {
+                        contentDisplay.innerHTML = marked.parse(decodedContent);
+                        // Highlight any code blocks within the markdown
+                        contentDisplay.querySelectorAll('pre code').forEach((block) => {
+                            hljs.highlightElement(block);
+                        });
+                    } else if (filetype === 'image/svg+xml') {
+                        const svgContainer = document.createElement('div');
+                        svgContainer.innerHTML = decodedContent; // Directly inject SVG string
+                        const svgElement = svgContainer.querySelector('svg');
+                        if (svgElement) {
+                            svgElement.classList.add('img-fluid'); // Bootstrap responsive image class
+                        }
+                        contentDisplay.appendChild(svgContainer);
+                    } else {
+                        contentDisplay.innerHTML = `<p>Unknown file type: "${filetype}"</p><pre><code>${decodedContent}</code></pre>`;
+                        hljs.highlightElement(contentDisplay.querySelector('code'));
+                    }
+
+                    // Scroll to content display for better UX
+                    contentDisplay.scrollIntoView({ behavior: 'smooth' });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
